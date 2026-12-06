@@ -10,5 +10,10 @@
             "extended": false
         }
     },
-    "postCreateCommand": "hugo mod get -u && chmod +x env.sh && ./env.sh"
+    "postCreateCommand": {
+        "Update Hugo Modules": "hugo mod get -u",
+        "Set Environment Script Permissions": "chmod +x env.sh",
+        "Configure Environment": "./env.sh"
+    },
+    "remoteUser": "vscode"
 }
