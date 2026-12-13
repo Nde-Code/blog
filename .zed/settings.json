@@ -1,0 +1,32 @@
+{
+    "file_scan_exclusions": [
+        "**/.hugo_build.lock",
+        "**/resources",
+        "**/_vendor",
+        "**/public",
+        "**/.DS_Store",
+        "**/.AppleDouble",
+        "**/.LSOverride",
+        "**/._*",
+        "**/Thumbs.db"
+    ],
+    "tab_size": 4,
+    "hard_tabs": false,
+    "format_on_save": "on",
+    "ensure_final_newline_on_save": true,
+    "remove_trailing_whitespace_on_save": true,
+    "preferred_line_length": 100,
+    "languages": {
+        "HTML": {
+            "format_on_save": "off"
+        },
+        "YAML": {
+            "tab_size": 2,
+            "hard_tabs": false
+        },
+        "TOML": {
+            "tab_size": 2,
+            "hard_tabs": false
+        }
+    }
+}
