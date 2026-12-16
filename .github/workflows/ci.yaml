@@ -14,6 +14,7 @@ on:
 
 jobs:
   format-check:
+    name: Format check (dprint)
     if: github.event_name == 'push' || github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
 
@@ -28,6 +29,7 @@ jobs:
         uses: dprint/check@84bad67496489d795764b52b60d0667746b2961f # v2.7
 
   link-check:
+    name: Link check (Lychee)
     runs-on: ubuntu-latest
 
     permissions:
