@@ -109,8 +109,8 @@ All submitted changes are automatically checked through the project's CI pipelin
 
 The pipeline includes the following checks:
 
-- **Formatting:** [dprint](https://dprint.dev/) is used to check whether files follow the project's formatting rules. Passing this check is recommended but not mandatory. If you are able to run and fix the formatting checks, please do so before submitting your pull request. Otherwise, I will take care of any necessary formatting corrections myself. No additional setup instructions are provided for this check.
-- **Links:** [Lychee](https://github.com/lycheeverse/lychee) is used to check links and identify broken or inaccessible URLs. All links must be valid and accessible before submitting a pull request. Contributors are responsible for checking their links.
+- **Formatting:** [dprint](https://dprint.dev/) checks Markdown, JSON, CSS, YAML, and TOML formatting. Run `dprint install` to install the configured plugins, then `dprint check` to check formatting before submitting a pull request. CI runs this check on pushes to `main`, pull requests, and manual executions.
+- **Links:** [Lychee](https://github.com/lycheeverse/lychee) checks links in Markdown files on every workflow run. It accepts HTTP `200`–`299` and `403` responses; contributors should still verify that links point to the intended, relevant pages.
 
 Passing the automated checks does not guarantee that a contribution will be accepted. All submissions are also subject to manual review.
 
@@ -121,8 +121,8 @@ Before opening a pull request, please make sure that:
 - Your changes are focused and relevant to the project.
 - All content changes are reflected in every currently supported language.
 - Articles and modifications meet the content quality requirements.
-- Formatting checks have been run if possible.
-- All links are valid and accessible.
+- `dprint check` passes.
+- Links point to the intended, relevant pages.
 - Commit messages follow the recommended convention.
 
 Please provide a clear description of your changes and explain their purpose.

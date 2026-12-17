@@ -25,35 +25,33 @@ The repository includes a preconfigured development environment for GitHub Codes
 
 If you prefer to work locally, make sure you have the following installed before running the project:
 
-| Tool                                                         | Description                                                                          |
-| ------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
-| **[Git](https://git-scm.com/)**                              | The version control tool used to clone repositories and push updates.                |
-| **[Go](https://go.dev/)**                                    | The programming language required to use this project, as it relies on Hugo Modules. |
-| **[Hugo](https://gohugo.io/)** (standard, v0.146.0 or later) | The Hugo edition and minimum version required to build and run the project.          |
+| Tool                                                         | Description                                                                 |
+| ------------------------------------------------------------ | --------------------------------------------------------------------------- |
+| **[Git](https://git-scm.com/)**                              | The version control tool used to clone repositories and push updates.       |
+| **[Go](https://go.dev/)** (v1.26.1 or later)                 | The version required by the project's Go module.                            |
+| **[Hugo](https://gohugo.io/)** (standard, v0.146.0 or later) | The Hugo edition and minimum version required to build and run the project. |
 
 > Using Linux is recommended (and required to run the environment checking script) for this project. If you are using Windows, use [WSL](https://github.com/microsoft/WSL).
 
 **Linux setup:**
 
-1. Open a terminal if you don't already have one open.
-2. Check your environment by running:
-   ```bash
-   bash env.sh
-   ```
-3. If the script indicates that everything is correct, you can continue; otherwise, install the missing tools.
-4. Clone the repository:
+1. Clone the repository:
    ```bash
    git clone https://github.com/Nde-Code/blog.git
    ```
-5. Go to the project directory:
+2. Go to the project directory:
    ```bash
    cd blog
    ```
-6. Update the theme if a newer version is available:
+3. Check that the required tools are installed:
+   ```bash
+   bash env.sh
+   ```
+4. Install any missing tools, then update the Hugo modules:
    ```bash
    hugo mod get -u
    ```
-7. Start the local development server:
+5. Start the local development server:
    ```bash
    hugo server
    ```
