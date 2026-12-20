@@ -56,7 +56,7 @@ jobs:
           echo "Go: $(go version)"
           echo "Hugo: $(hugo version)"
 
-      - name: Build site
+      - name: Build Hugo site
         run: |
           hugo \
             --gc \
